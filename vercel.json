@@ -1,0 +1,23 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/blackflag",   "destination": "/README-BlackFlag.html" },
+    { "source": "/leviathan",   "destination": "/README-Leviathan.html" },
+    { "source": "/shipwright",  "destination": "/README-ShipWright.html" },
+    { "source": "/tradewinds",  "destination": "/README-Tradewinds.html" },
+    { "source": "/windfall",    "destination": "/README-Windfall.html" },
+    { "source": "/admiral",     "destination": "/README-Admiral.html" },
+    { "source": "/update-1-4",  "destination": "/TTE_Update_1_4.html" }
+  ]
+}
